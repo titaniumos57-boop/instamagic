@@ -1,0 +1,34 @@
+# Laravel specific
+/vendor/
+node_modules/
+.env
+.env.backup
+.phpunit.result.cache
+Homestead.yaml
+Homestead.json
+npm-debug.log
+yarn-error.log
+
+# Laravel storage and cache files
+/storage/*.key
+/public/storage
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+
+# OS or IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# Composer and npm lock files (optional, if you regenerate each time)
+composer.lock
+package-lock.json
+
+# Other temporary files
+/public/hot
+/public/mix-manifest.json
